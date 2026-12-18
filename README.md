@@ -16,7 +16,7 @@
 - 🤖 Working on **AI** and **software applications**
 - 🌙 Experimenting on **Moonlight**
 - ☀️ Building **Daylight**
-- 🚀 Currently employed at a startup
+- 🚀 Currently employed at a startup and IT (Procurement Division) at State-owned Islamic Bank
 
 <img src="assets/divider.gif" width="100%" alt="">
 
